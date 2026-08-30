@@ -8,9 +8,6 @@
 
 ---
 
-## Project Overview
-This repository contains an automated end-to-end (E2E) testing suite built using **Java 17**, **Maven**, **JUnit 5**, and **Selenium 4** targeting the SauceDemo e-commerce application (`https://www.saucedemo.com`).
-
 ### Test Coverage (Requirements T1 - T8)
 - **T1 Navigation Smoke Test:** `SmokeTest.java` verifies page navigation and title assertion (`Swag Labs`).
 - **T2 Locator Strategies:** Demonstrates `By.id`, `By.className`, `By.cssSelector`, and non-positional `By.xpath` across Page Objects.

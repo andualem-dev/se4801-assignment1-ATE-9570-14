@@ -3,22 +3,23 @@
 **Student Name:** Andualem Yaregal  
 **Student ID:** ATE/9570/14  
 **Course:** Software Testing and Validation  
-**Target Website:** DelalaPlus (https://delalaplus.com/en)  
+**Target Website:** Swag Labs / SauceDemo (https://www.saucedemo.com)  
+**GitHub Repository:** https://github.com/andualem-dev/selenium-e2e-testing  
 
 ---
 
 ## Project Overview
-This repository contains an automated end-to-end (E2E) testing suite built using **Java 17**, **Maven**, **JUnit 5**, and **Selenium 4** targeting the DelalaPlus marketplace website (`https://delalaplus.com/en`).
+This repository contains an automated end-to-end (E2E) testing suite built using **Java 17**, **Maven**, **JUnit 5**, and **Selenium 4** targeting the SauceDemo e-commerce website (`https://www.saucedemo.com`).
 
 ### Test Coverage (Requirements T1 - T8)
-- **T1 Navigation Smoke Test:** `SmokeTest.java` verifies page loading and page title assertions (`Buy & Sell Anything`).
-- **T2 Locator Strategies:** Demonstrates `By.className`, `By.cssSelector`, and non-positional `By.xpath` across Page Objects.
-- **T3 Positive User Flow:** `PositiveFlowTest.java` executes the main search workflow and asserts results rendering.
-- **T4 Negative Path:** `NegativeFlowTest.java` attempts invalid login and asserts authentication error/blocking response.
-- **T5 Explicit Wait Strategy:** Uses `WebDriverWait` with `ExpectedConditions` in `BasePage.java` for dynamic SPA element handling. **Strictly 0 `Thread.sleep` calls.**
-- **T6 Parameterized Data-Driven Test:** `ParameterizedSearchTest.java` tests 3 distinct input values derived from **Equivalence Partitioning (EP)** and **Boundary Value Analysis (BVA)** (`electronics`, `   `, `@#$%^&*`).
-- **T7 Page Object Model (POM):** Clean modular encapsulation in `BasePage`, `HomePage`, `SearchPage`, and `LoginPage`.
-- **T8 Test Lifecycle:** `@BeforeEach` initializes headless Chrome driver; `@AfterEach` quits browser. Entire suite executes via `mvn test`.
+- **T1 Navigation Smoke Test:** `SmokeTest.java` verifies page navigation and title assertion (`Swag Labs`).
+- **T2 Locator Strategies:** Demonstrates `By.id`, `By.className`, `By.cssSelector`, and non-positional `By.xpath` across Page Objects.
+- **T3 Positive User Flow:** `PositiveFlowTest.java` automates full checkout workflow end-to-end and asserts `"Thank you for your order!"`.
+- **T4 Negative Path:** `NegativeFlowTest.java` tests invalid credential login and asserts error banner message.
+- **T5 Explicit Wait Strategy:** Implements `WebDriverWait` with `ExpectedConditions` in `BasePage.java`. **Strictly 0 `Thread.sleep` calls.**
+- **T6 Parameterized Data-Driven Test:** `ParameterizedLoginTest.java` runs `@ParameterizedTest` with EP & BVA inputs (`standard_user`, `locked_out_user`, empty password).
+- **T7 Page Object Model (POM):** Encapsulates elements & intention-revealing methods in `BasePage`, `LoginPage`, `InventoryPage`, `CartPage`, `CheckoutPage`.
+- **T8 Test Lifecycle:** `@BeforeEach` configures fresh headless Chrome driver; `@AfterEach` quits browser. Fully runnable via `mvn test`.
 
 ---
 

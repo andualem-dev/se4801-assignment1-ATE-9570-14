@@ -105,6 +105,7 @@ def build_pdf(filename="selenium_ate_9570_14.pdf"):
     meta_data = [
         [Paragraph("<b>Student Name:</b> Andualem Yaregal", body_style), Paragraph("<b>Student ID:</b> ATE/9570/14", body_style)],
         [Paragraph("<b>Target Website:</b> SauceDemo (https://www.saucedemo.com)", body_style), Paragraph("<b>Course Weight:</b> 15%", body_style)],
+        [Paragraph("<b>Git Author Email:</b> andualemyaregalmin@gmail.com", body_style), Paragraph("<b>GitHub Repository:</b> <u>https://github.com/andualem-dev/selenium-e2e-testing</u>", body_style)],
         [Paragraph("<b>Toolchain:</b> Java 17, Maven 3.9, JUnit 5, Selenium 4, Chrome Headless", body_style), Paragraph("<b>Execution Date:</b> August 2026", body_style)]
     ]
     t_meta = Table(meta_data, colWidths=[3.5*inch, 3.5*inch])

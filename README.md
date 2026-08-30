@@ -4,7 +4,7 @@
 **Student ID:** ATE/9570/14  
 **Course:** Software Testing and Validation  
 **Target Website:** Swag Labs / SauceDemo (https://www.saucedemo.com)  
-**GitHub Repository:** https://github.com/andualem-dev/selenium-e2e-testing  
+**GitHub Repository:** https://github.com/andualem-dev/se4801-assignment1-ATE-9570-14  
 
 ---
 
